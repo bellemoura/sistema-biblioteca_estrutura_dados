@@ -1,0 +1,6 @@
+{
+  "name": "Biblioteca Fácil — Gestão Integrada",
+  "description": "Sistema integrado de gestão de biblioteca para controle de acervo, empréstimos, devoluções, leitores e relatórios operacionais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
